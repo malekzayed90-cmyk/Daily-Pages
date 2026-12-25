@@ -181,6 +181,10 @@ a { color: var(--rust); }
     border-radius: 12px;
 }
 
+.actions {
+    display: grid;
+}
+
 .callout p { margin: 0; }
 .callout .callout-title { margin-bottom: 4px; font-weight: 600; }
 
